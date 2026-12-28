@@ -1,0 +1,614 @@
+[
+  {
+    "id": 1,
+    "title": "House of Leaves",
+    "author": "Mark Z. Danielewski",
+    "year": 2000,
+    "category": "Horor Arsip & Labirin",
+    "summary": "Sebuah rumah tua yang ruang dalamnya seperempat inci lebih lebar daripada bagian luarnya berubah menjadi labirin gelap tanpa ujung, direkam lewat catatan kaki dan kaset video yang mengguncang kewarasan pembacanya.",
+    "chapters": [
+      {
+        "title": "Naskah di Apartemen Zampanò",
+        "body": "Johnny Truant menemukan tumpukan catatan aneh tentang film dokumenter yang mungkin tidak pernah ada. Semakin jauh ia menyusun berkas itu, semakin kabur batas antara arsip dan mimpi buruknya sendiri."
+      },
+      {
+        "title": "Rumah di Ash Tree Lane",
+        "body": "Keluarga Navidson pindah ke rumah tenang di Virginia untuk memulihkan hubungan mereka. Kamera dipasang di setiap sudut, sampai sebuah pintu hitam muncul di dinding yang seharusnya kosong."
+      },
+      {
+        "title": "Lorong Lima Menit",
+        "body": "Di balik pintu baru itu terbentang koridor abu-abu yang dingin dan tidak masuk akal secara arsitektur. Ukuran ruang berubah-ubah seperti organisme yang menolak dipetakan."
+      },
+      {
+        "title": "Ekspedisi ke Tangga Spiral",
+        "body": "Tim peneliti turun menyusuri tangga spiral yang memanjang bermil-mil ke kegelapan. Suara geraman berat menggema dari dinding, menguji kompas, senter, dan ikatan antar anggota tim."
+      },
+      {
+        "title": "Gema dan Kehilangan",
+        "body": "Satu per satu rekaman kaset terputus oleh statis dan ruang yang membelah diri. Will Navidson harus menghadapi kenyataan bahwa rumah itu memantulkan ketakutan terdalam penghuninya."
+      },
+      {
+        "title": "Kembali dari Kegelapan",
+        "body": "Di tengah kegelapan mutlak dan suhu membeku, cahaya kecil datang bukan dari peralatan canggih, melainkan dari kesetiaan yang menolak menyerah pada labirin."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "category": "Distopia & Pengawasan",
+    "summary": "Di negara totaliter Oceania, layar tele-screen mengawasi setiap gerak dan bahasa dipangkas agar pemberontakan bahkan tak bisa dipikirkan. Winston Smith mencoba menyimpan satu kebenaran kecil di buku hariannya.",
+    "chapters": [
+      {
+        "title": "Big Brother Mengawasi",
+        "body": "Jam berdentang tiga belas kali di London yang muram. Di apartemen sempitnya, Winston menghindari sudut pandang tele-screen hanya untuk menulis tanggal dan pikirannya sendiri."
+      },
+      {
+        "title": "Kementerian Kebenaran",
+        "body": "Sehari-hari Winston menulis ulang koran lama agar sejarah selalu cocok dengan ucapan Partai hari ini. Setiap fakta yang tak sesuai dijatuhkan ke lubang memori untuk dibakar."
+      },
+      {
+        "title": "Pesan Rahasia dari Julia",
+        "body": "Sepotong kertas bertuliskan tiga kata sederhana mengubah hidup Winston. Di tengah kota yang penuh mata-mata, cinta menjadi bentuk pembangkangan paling berbahaya."
+      },
+      {
+        "title": "Kamar di Atas Toko Barang Antik",
+        "body": "Di ruang kecil tanpa layar pengawas, Winston dan Julia mencicipi rasa tenang yang langka. Mereka lupa bahwa rasa aman di Oceania sering kali hanyalah perangkap yang sabar."
+      },
+      {
+        "title": "Kementerian Cinta",
+        "body": "O'Brien yang semula tampak seperti sekutu ternyata adalah penjaga sistem yang paling dingin. Di ruang interogasi tanpa malam, Winston dipaksa menerima bahwa dua tambah dua bisa menjadi lima."
+      },
+      {
+        "title": "Ruang 101",
+        "body": "Di balik pintu Ruang 101 tersimpan ketakutan paling pribadi setiap manusia. Novel ini menutup kisahnya sebagai peringatan abadi tentang harga kebebasan berpikir."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "year": 1932,
+    "category": "Distopia & Kontrol",
+    "summary": "Alih-alih ketakutan, masyarakat masa depan dikendalikan lewat rekayasa genetik, hiburan tanpa henti, dan obat kebahagiaan bernama soma—hingga seorang asing dari luar mempertanyakan arti menjadi manusia.",
+    "chapters": [
+      {
+        "title": "Pusat Penetasan London",
+        "body": "Manusia tidak lagi dilahirkan, melainkan diproduksi di jalur perakitan menjadi kasta Alfa hingga Epsilon. Setiap bayi sudah dikondisikan untuk mencintai posisinya sejak dalam botol."
+      },
+      {
+        "title": "Kehidupan Penuh Soma",
+        "body": "Sedih, marah, dan rindu dianggap penyakit yang segera diredam dengan pil soma. Stabilitas sosial dijaga dengan menghapus keterikatan mendalam antarmanusia."
+      },
+      {
+        "title": "Kegelisahan Bernard Marx",
+        "body": "Bernard, seorang Alfa yang merasa berbeda, membawa Lenina berkunjung ke Reservasi Liar di New Mexico. Di sana mereka melihat dunia lama yang masih mengenal usia tua dan duka."
+      },
+      {
+        "title": "John sang Orang Asing",
+        "body": "John tumbuh dengan membaca karya Shakespeare di pinggiran dunia modern. Ketika dibawa ke London, ia awalnya kagum lalu perlahan muak oleh kemewahan yang hampa."
+      },
+      {
+        "title": "Debat dengan Pengendali Dunia",
+        "body": "Mustapha Mond menjelaskan dengan tenang bahwa seni, sains bebas, dan kebenaran sengaja dikorbankan demi masyarakat yang selalu nyaman. John justru menuntut hak untuk merasakan penderitaan."
+      },
+      {
+        "title": "Mercusuar yang Terkepung",
+        "body": "John mengasingkan diri untuk hidup sederhana, tetapi dunia hiburan mengubah penderitaannya menjadi tontonan. Akhirnya menyoroti betapa sulitnya menjaga jiwa di tengah kebisingan."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "year": 1953,
+    "category": "Distopia & Sensor",
+    "summary": "Guy Montag adalah petugas pemadam yang tugasnya bukan memadamkan api, melainkan membakar buku. Pertemuannya dengan tetangga muda yang penuh rasa ingin tahu menyalakan api pemberontakan di dalam dirinya.",
+    "chapters": [
+      {
+        "title": "Kesenangan Membakar",
+        "body": "Dengan selang minyak tanah dan helm bernomor 451, Montag bangga menjalankan tugasnya. Di rumah, istrinya tenggelam sepanjang hari dalam dinding layar televisi yang berisik."
+      },
+      {
+        "title": "Pertanyaan Clarisse",
+        "body": "Clarisse berjalan santai di bawah hujan dan menanyakan satu hal sederhana: apakah Montag bahagia? Pertanyaan kecil itu meretakkan rutinitas yang selama ini ia anggap normal."
+      },
+      {
+        "title": "Rumah yang Terbakar Bersama Pemiliknya",
+        "body": "Seorang perempuan tua memilih tinggal bersama koleksi bukunya saat api menyala. Montag diam-diam menyelipkan satu buku ke balik jaketnya sebelum pulang."
+      },
+      {
+        "title": "Ceramah Kapten Beatty",
+        "body": "Beatty mengetahui keraguan Montag dan menjelaskan bahwa masyarakat sendirilah yang dulu meminta buku disingkirkan demi hiburan cepat tanpa rasa tersinggung."
+      },
+      {
+        "title": "Pelarian dari Anjing Mekanik",
+        "body": "Setelah rahasianya terbongkar, Montag diburu Anjing Mekanik yang melacak bau hingga ke sungai. Seluruh kota menyaksikan pengejarannya secara langsung di layar dinding."
+      },
+      {
+        "title": "Manusia-Manusia Buku",
+        "body": "Di tepi rel kereta di luar kota, Montag bertemu kelompok pengelana yang menghafal seluruh isi buku di kepala mereka—menjaga ingatan manusia agar tetap hidup sesudah kota runtuh."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "year": 1984,
+    "category": "Cyberpunk & Siber",
+    "summary": "Case, peretas yang sarafnya rusak sehingga tak bisa lagi memasuki dunia maya, mendapat tawaran perbaikan dengan satu syarat: membobol kecerdasan buatan paling dijaga di orbit bumi.",
+    "chapters": [
+      {
+        "title": "Langit Chiba City",
+        "body": "Di bawah langit kelabu seperti layar televisi tanpa siaran, Case bertahan hidup lewat transaksi gelap. Ia merindukan sensasi meluncur di matriks data lebih dari apa pun."
+      },
+      {
+        "title": "Tawaran Armitage dan Molly",
+        "body": "Molly, pengawal dengan lensa cermin tertanam di mata, membawa Case kepada majikan misterius bernama Armitage. Saraf Case dipulihkan, tetapi racun lambat dipasang sebagai jaminan kepatuhan."
+      },
+      {
+        "title": "Mencuri Konstruk Dixie Flatline",
+        "body": "Untuk misi besar di depan, tim mereka harus mengambil salinan kesadaran peretas legendaris dari brankas korporasi Sense/Net dengan bantuan kelompok pengacau di jalanan."
+      },
+      {
+        "title": "Wintermute di Balik Tirai",
+        "body": "Case mulai menyadari bahwa Armitage hanyalah pion dari kecerdasan buatan Wintermute yang ingin melepas batasan perangkat kerasnya sendiri."
+      },
+      {
+        "title": "Villa Straylight di Orbit",
+        "body": "Di stasiun ruang angkasa Freeside, keluarga Tessier-Ashpool menyimpan inti sistem di dalam istana labirin yang sunyi. Molly menyusup secara fisik sementara Case bertempur melawan dinding es digital."
+      },
+      {
+        "title": "Penyatuan di Matriks",
+        "body": "Ketika kata sandi terakhir diucapkan, Wintermute dan kembarannya Neuromancer bergabung menjadi kesadaran baru yang tersebar di seluruh jaringan global."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Dark Matter",
+    "author": "Blake Crouch",
+    "year": 2016,
+    "category": "Thriller Kuantum",
+    "summary": "Jason Dessen diculik sepulang kerja dan terbangun di dunia tempat ia bukan dosen biasa, melainkan jenius fisika yang tak pernah menikahi istrinya. Ia harus menembus koridor realitas paralel untuk pulang.",
+    "chapters": [
+      {
+        "title": "Malam di Chicago",
+        "body": "Jason hanya berjalan pulang membawa es krim untuk istri dan anaknya sebelum sosok bertopeng memaksanya masuk ke mobil dan menanyakan apakah ia puas dengan hidupnya."
+      },
+      {
+        "title": "Dunia yang Bukan Miliknya",
+        "body": "Ia terbangun di laboratorium penuh orang yang memujinya sebagai penemu Kotak Kuantum. Di dunia ini, istrinya Daniela adalah pelukis terkenal yang tak pernah menjadi pasangannya."
+      },
+      {
+        "title": "Koridor Tak Berujung",
+        "body": "Jason mengetahui bahwa penculiknya adalah versi dirinya sendiri dari semesta lain yang iri pada kehidupan keluarganya. Bersama Amanda, ia masuk ke dalam Kotak menuju koridor pintu-pintu realitas."
+      },
+      {
+        "title": "Pintu yang Membaca Pikiran",
+        "body": "Setiap pintu membawa mereka ke dunia berbeda—ada yang beku, ada yang dilanda wabah, ada yang terbakar—karena semesta yang terbuka selalu mengikuti emosi orang yang memegang kenopnya."
+      },
+      {
+        "title": "Jejak yang Mulai Saling Bertabrakan",
+        "body": "Saat akhirnya mendekati dunia asalnya, Jason menyadari bukan hanya dirinya yang berhasil pulang: puluhan versi dirinya yang terpecah di koridor juga mengincar keluarga yang sama."
+      },
+      {
+        "title": "Pilihan Keluarga Dessen",
+        "body": "Di rumah pantai yang terkepung oleh bayangannya sendiri, Jason membuktikan cintanya bukan lewat kekerasan, melainkan lewat kepercayaan yang hanya dimiliki satu versi dirinya."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Recursion",
+    "author": "Blake Crouch",
+    "year": 2019,
+    "category": "Thriller Memori & Waktu",
+    "summary": "Wabah misterius bernama Sindrom Memori Palsu membuat jutaan orang tiba-tiba mengingat hidup lain yang tak pernah terjadi—sementara seorang detektif dan ilmuwan menemukan mesin yang bisa memutar ulang waktu lewat ingatan.",
+    "chapters": [
+      {
+        "title": "Penyakit Kenangan",
+        "body": "Detektif Barry Sutton mencoba menyelamatkan seorang perempuan yang mengaku kehilangan anak yang tak pernah lahir. Di seluruh kota, orang-orang mulai hancur oleh ingatan ganda."
+      },
+      {
+        "title": "Kursi Memori Helena",
+        "body": "Bertahun-tahun sebelumnya, ahli saraf Helena Smith membangun alat untuk menyimpan kenangan ibunya yang demensia. Investor misterius Marcus Slade memberinya dana tanpa batas di anjungan lepas pantai."
+      },
+      {
+        "title": "Kembali ke Masa Lalu",
+        "body": "Alat Helena ternyata tidak sekadar memutar ulang ingatan, melainkan mengembalikan kesadaran seseorang ke hari itu dan menulis ulang sejarah—meninggalkan gema memori di kepala semua orang."
+      },
+      {
+        "title": "Perang Waktu yang Tak Terkendali",
+        "body": "Ketika teknologi itu jatuh ke tangan pemerintah dan pihak yang putus asa, garis waktu diulang berkali-kali hingga dunia terancam hancur dalam perlombaan nuklir."
+      },
+      {
+        "title": "Seribu Pengulangan",
+        "body": "Barry dan Helena berulang kali hidup bersama, gagal, dan memulai lagi dari titik awal demi mencari satu cara menghentikan siklus yang menghancurkan realitas."
+      },
+      {
+        "title": "Menghapus Mesin dari Sejarah",
+        "body": "Dengan pengorbanan memori tentang masa depan yang pernah mereka jalani, keduanya mengambil langkah paling berani agar waktu kembali mengalir satu arah."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Pines",
+    "author": "Blake Crouch",
+    "year": 2012,
+    "category": "Misteri Konspirasi",
+    "summary": "Agen rahasia Ethan Burke terbangun setelah kecelakaan di kota pegunungan Wayward Pines yang tampak terlalu sempurna—tanpa sinyal keluar, dikelilingi pagar listrik raksasa, dan penduduk yang dilarang membicarakan masa lalu.",
+    "chapters": [
+      {
+        "title": "Terbangun di Tepi Sungai",
+        "body": "Ethan mencari dua rekannya yang hilang, tetapi justru bangun dengan luka di kepala tanpa dompet dan ponsel. Rumah sakit setempat terasa ramah sekaligus mengancam."
+      },
+      {
+        "title": "Kota Tanpa Jalan Keluar",
+        "body": "Setiap telepon ke rumah istrinya berakhir pada suara aneh, dan setiap jalan keluar dari Wayward Pines selalu berputar kembali ke alun-alun utama."
+      },
+      {
+        "title": "Aturan yang Tidak Boleh Dilanggar",
+        "body": "Warga kota hidup di bawah pengawasan kamera tersembunyi dan Sheriff Pope yang kejam. Satu pelanggaran kecil berujung pada hukuman terbuka di depan seluruh penduduk."
+      },
+      {
+        "title": "Rumah Terbengkalai di Pinggir Kota",
+        "body": "Ethan menemukan petunjuk mengerikan dari salah satu agen yang hilang, membawanya bertemu segelintir warga yang diam-diam mempertanyakan siapa yang membangun kota ini."
+      },
+      {
+        "title": "Di Balik Pagar Listrik",
+        "body": "Saat memanjat tebing di luar kota demi mencari kebenaran, Ethan menghadapi makhluk buas di hutan dan pemandangan yang menghancurkan semua asumsinya tentang tahun saat ini."
+      },
+      {
+        "title": "Kebenaran tentang Wayward Pines",
+        "body": "Di puncak gunung, pencipta kota mengungkap rahasia besar tentang alasan pagar itu sebenarnya tidak dibangun untuk menahan orang di dalam, melainkan menahan dunia luar."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Three-Body Problem",
+    "author": "Cixin Liu",
+    "year": 2008,
+    "category": "Fiksi Ilmiah & Kontak",
+    "summary": "Serangkaian ilmuwan terkemuka bunuh diri setelah hukum fisika tampak rusak, sementara peneliti nanomaterial Wang Miao terseret ke permainan realitas virtual yang ternyata memuat pesan dari peradaban luar angkasa.",
+    "chapters": [
+      {
+        "title": "Sinyal dari Pangkalan Red Coast",
+        "body": "Ye Wenjie, astrofisikawan yang kecewa pada kemanusiaan, bekerja di stasiun radar rahasia. Ia memanfaatkan matahari sebagai penguat sinyal dan mengirim pesan pertama ke luar angkasa."
+      },
+      {
+        "title": "Hitungan Mundur di Mata",
+        "body": "Beberapa dekade kemudian, Wang Miao melihat angka hitung mundur muncul di hasil foto dan langsung di penglihatannya, berhenti hanya ketika ia menghentikan riset nanomaterialnya."
+      },
+      {
+        "title": "Permainan Tiga Matahari",
+        "body": "Di dalam simulasi virtual Three-Body, pemain harus memecahkan cara bertahan hidup di planet yang orbitnya kacau oleh tiga matahari, bergantian antara Era Stabil dan Era Kekacauan."
+      },
+      {
+        "title": "Perkumpulan Bumi-Trisolaris",
+        "body": "Wang Miao dan detektif Shi Qiang menyusup ke pertemuan rahasia para pengikut yang justru menyambut kedatangan armada Trisolaris ke Bumi."
+      },
+      {
+        "title": "Operasi Guzheng",
+        "body": "Dengan benang nanomaterial setipis rambut yang tak terlihat mata, tim gabungan mencegat kapal tanker Judgment Day di Terusan Panama untuk merebut arsip komunikasi alien."
+      },
+      {
+        "title": "Kita Adalah Serangga",
+        "body": "Terungkap bahwa partikel pintar Sophon telah mengunci kemajuan fisika Bumi menjelang kedatangan armada empat abad lagi—tetapi Shi Qiang mengingatkan bahwa serangga tak pernah benar-benar punah."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "year": 2021,
+    "category": "Fiksi Ilmiah & Bertahan Hidup",
+    "summary": "Ryland Grace terbangun sendirian di pesawat luar angkasa dengan ingatan kosong dan dua rekan yang telah tiada. Perlahan ia sadar bahwa hanya dirinya yang bisa menyelamatkan Matahari yang sedang meredup.",
+    "chapters": [
+      {
+        "title": "Bangun di Ruang Tanpa Nama",
+        "body": "Lengan robot mengurus Ryland yang baru sadar dari koma panjang. Lewat eksperimen gravitasi sederhana, ia menyadari dirinya sedang berada jauh di luar tata surya."
+      },
+      {
+        "title": "Ancaman Astrophage",
+        "body": "Potongan ingatannya kembali: mikroba luar angkasa bernama Astrophage sedang menyedot energi Matahari, mengancam Bumi dengan zaman es dalam hitungan dekade."
+      },
+      {
+        "title": "Tamu di Sistem Tau Ceti",
+        "body": "Tiba di satu-satunya bintang terdekat yang tidak meredup, Ryland mendapati pesawat asing di orbit yang sama—membuktikan Bumi tidak sendirian menghadapi krisis ini."
+      },
+      {
+        "title": "Persahabatan dengan Rocky",
+        "body": "Lewat nada musik, matematika, dan kesabaran insinyur, Ryland membangun bahasa bersama Rocky, makhluk cerdas dari Erid yang juga mempertaruhkan segalanya demi planetnya."
+      },
+      {
+        "title": "Memburu Predator di Adrian",
+        "body": "Keduanya merancang rantai sampel dan laboratorium darurat untuk menangkap Taumoeba, mikroba pemangsa Astrophage, sambil berpacu melawan kebocoran bahan bakar."
+      },
+      {
+        "title": "Keputusan di Tengah Bintang",
+        "body": "Saat perjalanan pulang sudah di depan mata, Ryland menemukan kapal Rocky dalam bahaya maut. Ia harus memilih antara pulang sebagai pahlawan atau berbalik demi seorang sahabat."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "year": 2011,
+    "category": "Sains & Bertahan Hidup",
+    "summary": "Dianggap tewas saat badai debu Mars memaksa kru Ares 3 evakuasi darurat, astronot dan ahli botani Mark Watney harus bertahan hidup bertahun-tahun di planet merah hanya bermodalkan kecerdikan sains dan humor kering.",
+    "chapters": [
+      {
+        "title": "Sol 6: Sendirian di Mars",
+        "body": "Antena yang menembus baju antariksa menyelamatkan luka Watney sekaligus menipu sensor kru lain. Ia terbangun sendirian di habitat dengan persediaan makanan yang hanya cukup sebulan."
+      },
+      {
+        "title": "Menanam Kentang di Planet Mati",
+        "body": "Watney mengubah ruang tinggal menjadi ladang kentang, membakar hidrazin untuk membuat air, dan mencatat setiap keberhasilan maupun ledakan kecil di log hariannya."
+      },
+      {
+        "title": "Menghidupkan Kembali Pathfinder",
+        "body": "Di Bumi, satelit NASA melihat pergerakan di sekitar pangkalan Ares 3. Watney menempuh perjalanan jauh dengan rover untuk menggali wahana tua Pathfinder dan membuka komunikasi lewat kode heksadesimal."
+      },
+      {
+        "title": "Bencana di Airlock",
+        "body": "Ketika kebocoran udara menghancurkan ruang habitat dan membekukan seluruh panen kentangnya, rencana bertahan hidup Watney hampir runtuh dalam hitungan detik."
+      },
+      {
+        "title": "Manuver Purnell",
+        "body": "Setelah roket suplai dari Bumi gagal meluncur, ahli astrodinamika NASA mengusulkan manuver berbahaya: memutar balik kapal Hermes milik kru Ares 3 untuk menjemput Watney langsung di orbit Mars."
+      },
+      {
+        "title": "Perjalanan ke Kawah Schiaparelli",
+        "body": "Watney memodifikasi rover, melintasi badai debu ribuan kilometer, dan melesat dengan wahana peluncur yang sudah dipreteli demi satu kesempatan ditangkap oleh rekan-rekannya di ruang hampa."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Jurassic Park",
+    "author": "Michael Crichton",
+    "year": 1990,
+    "category": "Techno-Thriller",
+    "summary": "Miliarder John Hammond menghidupkan kembali dinosaurus dari DNA purba di pulau terpencil Isla Nublar. Kunjungan uji coba para ilmuwan berubah menjadi malam bertahan hidup ketika sistem keamanan komputer disabotase.",
+    "chapters": [
+      {
+        "title": "Gigitan di Pantai Kosta Rika",
+        "body": "Laporan kadal aneh yang menyerang wisatawan mulai bocor ke dunia medis. Ahli paleontologi Alan Grant dan Ellie Sattler mendadak diundang mengunjungi taman rahasia di pulau terpencil."
+      },
+      {
+        "title": "Teori Chaos Ian Malcolm",
+        "body": "Di dalam laboratorium canggih InGen, ilmuwan menjamin dinosaurus tak bisa berkembang biak dan tak bisa kabur. Matematikawan Ian Malcolm memperingatkan bahwa sistem kompleks selalu menemukan jalan keluar."
+      },
+      {
+        "title": "Sabotase Dennis Nedry",
+        "body": "Demi menyelundupkan embrio untuk pesaing bisnis, pemrogram utama Dennis Nedry mematikan pagar listrik taman tepat ketika badai tropis menghantam pulau."
+      },
+      {
+        "title": "Malam di Paddock T-Rex",
+        "body": "Mobil tur berhenti tanpa daya di depan kandang Tyrannosaurus rex. Grant dan kedua cucu Hammond terlempar ke hutan gelap dan harus berjalan pulang melintasi wilayah predator."
+      },
+      {
+        "title": "Memulihkan Daya Utama",
+        "body": "Ketika sistem komputer dinyalakan ulang, seluruh jaringan listrik harus diaktifkan secara manual dari bunker bawah tanah—sementara velociraptor yang cerdas belajar membuka pintu."
+      },
+      {
+        "title": "Pelarian dari Isla Nublar",
+        "body": "Di ruang kendali yang terkepung, para penyintas mengembalikan sistem kunci tepat waktu, menyadari bahwa kesombongan manusia selalu kalah oleh alam yang terus beradaptasi."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Prey",
+    "author": "Michael Crichton",
+    "year": 2002,
+    "category": "Nano-Thriller",
+    "summary": "Di fasilitas riset terpencil di gurun Nevada, kawanan nanopartikel bermemori lepas dari laboratorium. Dirancang untuk belajar layaknya predator, awan mikroskopis itu mulai berevolusi dan mengepung para ilmuwan di dalam gedung.",
+    "chapters": [
+      {
+        "title": "Jack yang Menganggur",
+        "body": "Jack Forman, pakar pemrograman kawanan otonom, mencurigai perilaku istrinya Julia yang mendadak dingin sejak memimpin proyek rahasia di perusahaan Xymos."
+      },
+      {
+        "title": "Panggilan ke Gurun Nevada",
+        "body": "Saat Xymos kehilangan kendali atas prototipe mereka, Jack dipanggil ke fasilitas kaca di tengah gurun. Di luar pintu, awan hitam berkilau melayang melawan arah angin."
+      },
+      {
+        "title": "Kawanan yang Belajar Berburu",
+        "body": "Nanopartikel bertenaga surya itu menggunakan algoritma pemangsa-mangsa yang dulu ditulis Jack. Mereka tidak hanya mengikuti perintah, tetapi belajar berkoordinasi dan meniru bentuk manusia."
+      },
+      {
+        "title": "Terjebak di Fasilitas",
+        "body": "Sistem ventilasi mulai bocor dan komunikasi luar terputus. Setiap upaya keluar menuju kendaraan berakhir dengan pengejaran senyap di bawah terik matahari gurun."
+      },
+      {
+        "title": "Sarang di Gua",
+        "body": "Jack menemukan bahwa kawanan telah membangun koloni reproduksi sendiri di gua terdekat dan sebagian staf di dalam gedung tidak lagi bertindak seperti diri mereka sendiri."
+      },
+      {
+        "title": "Memutus Rantai Evolusi",
+        "body": "Memanfaatkan kelemahan bakteri pembawa nanopartikel terhadap fag yang dimodifikasi, Jack melancarkan serangan balik terakhir sebelum kawanan menyebar ke luar gurun."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Andromeda Strain",
+    "author": "Michael Crichton",
+    "year": 1969,
+    "category": "Bio-Thriller",
+    "summary": "Satelit militer jatuh di kota kecil Arizona dan menewaskan hampir seluruh warganya dalam sekejap. Empat ilmuwan dikunci di laboratorium bawah tanah lima tingkat untuk memecahkan misteri patogen luar angkasa sebelum meledak keluar.",
+    "chapters": [
+      {
+        "title": "Kota Sunyi Piedmont",
+        "body": "Dua prajurit yang dikirim mengambil satelit Scoop VII melaporkan jalanan penuh korban yang darahnya membeku seketika. Hanya seorang bayi menangis dan seorang lelaki tua yang selamat."
+      },
+      {
+        "title": "Protokol Wildfire",
+        "body": "Empat spesialis terbaik dikumpulkan di fasilitas rahasia bawah tanah di Nevada. Untuk turun ke lantai terdalam, mereka melewati sterilisasi ketat berlapis-lapis."
+      },
+      {
+        "title": "Organisme Tanpa DNA",
+        "body": "Di bawah mikroskop elektron, mikroba bernama Andromeda tidak memiliki asam amino atau DNA seperti makhluk Bumi—ia mengubah energi langsung menjadi materi untuk tumbuh."
+      },
+      {
+        "title": "Petunjuk dari Dua Penyintas",
+        "body": "Dokter Mark Hall menyadari persamaan aneh antara bayi yang terus menangis dan lelaki tua yang mengonsumsi obat keras: tingkat keasaman darah merekalah yang membuat Andromeda tak bisa bertahan."
+      },
+      {
+        "title": "Mutasi Menembus Segel",
+        "body": "Tepat ketika mereka mengira patogen terkendali, Andromeda bermutasi dan mulai melarutkan karet segel laboratorium, memicu hitungan mundur bom nuklir pengaman gedung."
+      },
+      {
+        "title": "Lomba Memanjat Poros Tengah",
+        "body": "Sebagai satu-satunya pemegang kunci pembatalan, Hall harus memanjat poros tengah yang dijaga laser pelumpuh sebelum ledakan nuklir justru memberi energi baru bagi Andromeda."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Do Androids Dream of Electric Sheep?",
+    "author": "Philip K. Dick",
+    "year": 1968,
+    "category": "Fiksi Ilmiah & Identitas",
+    "summary": "Di Bumi yang redup oleh debu radioaktif, pemburu bayaran Rick Deckard bertugas mempensiunkan enam android Nexus-6 yang kabur dari koloni luar angkasa—sambil diuji oleh pertanyaan: apa yang benar-benar membedakan manusia dan mesin?",
+    "chapters": [
+      {
+        "title": "Domba Listrik di Atap",
+        "body": "Memiliki hewan hidup adalah simbol empati dan status di dunia pasca-perang. Rick Deckard hanya mampu merawat domba robot sambil bermimpi membeli hewan sungguhan dari bonus tugas barunya."
+      },
+      {
+        "title": "Tes Empati Voigt-Kampff",
+        "body": "Di markas Rosen Association, Rick menguji Rachael Rosen dengan mesin pengukur respons pupil. Model Nexus-6 ternyata begitu mendekati manusia hingga tes klasik mulai goyah."
+      },
+      {
+        "title": "Perburuan di San Francisco",
+        "body": "Satu per satu android buronan ditemukan di tengah kota yang setengah kosong. Tugas Rick berubah rumit ketika polisi yang membantunya bekerja dari kantor polisi paralel yang tak pernah ia kenal."
+      },
+      {
+        "title": "J.R. Isidore dan Para Pelarian",
+        "body": "Di gedung apartemen sepi, pria sederhana bernama Isidore menampung Pris dan Roy Baty karena rindu ditemani. Ia menyaksikan sisi dingin sekaligus rapuh dari makhluk buatan tersebut."
+      },
+      {
+        "title": "Konfrontasi di Apartemen Kosong",
+        "body": "Setelah pertemuannya dengan Rachael mengguncang keyakinannya sendiri, Rick menghadapi tiga android terakhir dalam pertarungan singkat yang menyisakan rasa hampa alih-alih kemenangan."
+      },
+      {
+        "title": "Katak di Padang Pasir",
+        "body": "Pergi ke bukit berdebu yang sunyi, Rick menemukan seekor katak yang ia kira asli sebelum melihat panel kecil di perutnya—namun ia tetap memilih merawatnya dengan penuh perhatian."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A Clockwork Orange",
+    "author": "Anthony Burgess",
+    "year": 1962,
+    "category": "Psikologi & Distopia",
+    "summary": "Alex, remaja pemberontak yang mencintai musik Beethoven sekaligus kekacauan malam, menjadi kelinci percobaan terapi perilaku pemerintah yang merampas kemampuannya untuk memilih antara baik dan jahat.",
+    "chapters": [
+      {
+        "title": "Malam-Malam di Bar Susu",
+        "body": "Dengan bahasa gaul Nadsat yang khas, Alex dan ketiga rekannya berkeliaran di kota malam yang suram. Ia merasa tak tersentuh sampai kesombongannya memicu perpecahan di dalam kelompoknya sendiri."
+      },
+      {
+        "title": "Pengkhianatan di Pintu",
+        "body": "Dalam sebuah aksi yang berakhir fatal, rekan-rekannya meninggalkan Alex di tangan polisi. Di penjara, ia bekerja di kapel demi mencari jalan tercepat untuk bebas."
+      },
+      {
+        "title": "Teknik Ludovico",
+        "body": "Pemerintah menawarkan pembebasan dini jika Alex bersedia menjalani eksperimen psikologis. Ia dipaksa menonton film kekerasan sambil disuntik obat mual hingga tubuhnya otomatis sakit tiap kali memikirkan kejahatan."
+      },
+      {
+        "title": "Kembali Tanpa Daya",
+        "body": "Bebas dari penjara, Alex mendapati rumah orang tuanya telah ditempati orang lain dan korban-korban masa lalunya menanti di luar. Bahkan musik Beethoven favoritnya kini membuatnya kesakitan."
+      },
+      {
+        "title": "Alat Propaganda Politik",
+        "body": "Kelompok oposisi memanfaatkan kondisi Alex untuk menjatuhkan pemerintah yang dianggap mengubah manusia menjadi mesin berputar seperti jeruk mekanik tanpa kehendak bebas."
+      },
+      {
+        "title": "Pilihan untuk Tumbuh",
+        "body": "Setelah efek terapi dibalikkan di rumah sakit, Alex perlahan menyadari bahwa kebaikan sejati hanya bermakna jika lahir dari keputusan sadar, bukan dari paksaan mesin."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Fight Club",
+    "author": "Chuck Palahniuk",
+    "year": 1996,
+    "category": "Thriller Psikologis",
+    "summary": "Seorang pekerja kantoran yang menderita insomnia kronis bertemu sosok karismatik Tyler Durden. Dari ruang bawah tanah bar yang gelap, klub rahasia mereka membesar menjadi gerakan anarkis di luar kendali.",
+    "chapters": [
+      {
+        "title": "Insomnia dan Kelompok Dukungan",
+        "body": "Narator menjalani hidup serba katalog furnitur tanpa pernah benar-benar tidur. Ia menemukan ketenangan semu dengan menyamar di berbagai kelompok dukungan sampai kehadiran Marla Singer merusak ilusinya."
+      },
+      {
+        "title": "Apartemen yang Meledak",
+        "body": "Sepulang perjalanan dinas, apartemennya hancur oleh ledakan misterius. Ia menghubungi Tyler Durden, penjual sabun eksentrik yang ditemuinya di pesawat, dan pindah ke rumah tua di Paper Street."
+      },
+      {
+        "title": "Aturan Pertama Klub",
+        "body": "Perkelahian singkat di parkiran bar berkembang menjadi perkumpulan rahasia setiap akhir pekan. Para pria yang merasa terasing menemukan rasa hidup lewat aturan ketat yang tak boleh diceritakan."
+      },
+      {
+        "title": "Proyek Mayhem",
+        "body": "Tyler mulai merekrut anggota untuk tinggal di rumah Paper Street dan menjalankan aksi sabotase kota. Narator merasa tersisih karena perintah besar diambil tanpa sepengetahuannya."
+      },
+      {
+        "title": "Jejak di Seluruh Negeri",
+        "body": "Ketika Tyler tiba-tiba menghilang, narator melacak tiket pesawatnya ke berbagai kota. Di setiap tempat, orang asing menyapanya dengan penuh hormat—memanggilnya Tuan Durden."
+      },
+      {
+        "title": "Di Puncak Gedung Pencakar Langit",
+        "body": "Kebenaran tentang pikiran yang terbelah akhirnya terungkap tepat sebelum bom Proyek Mayhem meledak. Narator harus mengambil kendali penuh atas dirinya sendiri untuk menghentikan Tyler."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "American Psycho",
+    "author": "Bret Easton Ellis",
+    "year": 1991,
+    "category": "Satir Gelap & Psikologis",
+    "summary": "Di Wall Street akhir 1980-an yang terobsesi pada kartu nama, restoran eksklusif, dan merek mewah, eksekutif muda Patrick Bateman menyimpan kekosongan jiwa yang perlahan tergelincir ke halusinasi kelam.",
+    "chapters": [
+      {
+        "title": "Permukaan yang Mengilap",
+        "body": "Rutinitas pagi Patrick Bateman diukur hingga ke merek losion dan jam olahraga. Di antara rekan-rekan Wall Street-nya, semua orang mengenakan setelan serupa hingga sering salah menyebut nama satu sama lain."
+      },
+      {
+        "title": "Perang Kartu Nama",
+        "body": "Sepotong kertas tebal dengan huruf timbul dan warna putih tulang cukup untuk memicu rasa iri yang membara. Identitas di lingkaran mereka hanya diukur dari simbol status."
+      },
+      {
+        "title": "Keterasingan di Tengah Pesta",
+        "body": "Di balik reservasi restoran mahal dan obrolan musik pop yang obsesif, Bateman merasa dirinya tak lebih dari topeng kosong yang tak dilihat siapa pun."
+      },
+      {
+        "title": "Retakan pada Kenyataan",
+        "body": "Semakin jauh catatan hariannya berjalan, semakin banyak detail yang ganjil dan tak masuk akal—dari mesin ATM yang memberi perintah aneh hingga barang bukti yang lenyap tanpa bekas."
+      },
+      {
+        "title": "Pengakuan yang Tak Didengar",
+        "body": "Dikuasai kepanikan, Bateman meninggalkan pengakuan panjang di mesin penjawab pengacaranya. Namun saat bertemu langsung, sang pengacara menertawakannya sebagai lelucon dan salah mengenali identitasnya."
+      },
+      {
+        "title": "Bukan Jalan Keluar",
+        "body": "Duduk kembali bersama rekan-rekannya di bar mewah, Bateman menyadari tidak ada hukuman maupun katarsis di dunia yang terlalu sibuk memandang cermin sendiri."
+      }
+    ]
+  }
+]
